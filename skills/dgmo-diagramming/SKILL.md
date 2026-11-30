@@ -63,7 +63,10 @@ Valid markup is the floor, not the goal. A good diagram reads at a glance. Apply
   <!-- TITLE end -->
   <!-- CATEGORIZE start -->
 - **Categorize and color — by default, not only when obvious.** Before drawing, find the axis that sorts the items into kinds and color by it: layer (frontend / backend / data), role (client / service / datastore), trust zone (internal / external / third-party), status (done / active / blocked), owner/team, or read-path vs write-path. Almost every diagram has such an axis — actively look for one rather than leaving everything monochrome. Express it with a **tag group**, never ad-hoc per-node colors: declare `tag <Axis> as t` (the name is a single word — `tag TrustZone as tz` — or quote a multi-word name: `tag "Trust Zone" as tz`), indent the category values (a trailing color is optional — bare values auto-pick a palette color), set `active-tag <Axis>` in the header — after the tag group and before the first element, because a type such as c4 refuses it after content — then assign each item `Node t: <Category>` (see the tag-group syntax in the per-type section below). **Bracket, block, body, event-line and whiteboard** take the tag group but no `active-tag` line — declare the group and stop there; on event-line the line would be drawn as an element. **Class, flowchart, wireframe, raci, pyramid, ring, sankey, tech-radar, venn, version-control, wordcloud, arc, bar, clock, countdown, funnel, function, goal, heatmap, line, pie, polar-area, quadrant, radar, scatter, slope, waterfall, dot, boxplot and histogram** take no tag group at all — skip this rule for them. Most report the lines; pyramid, ring, sankey, venn, version-control and wordcloud read them as content, and flowchart and tech-radar drop them without a word. Only the 11 named palette colors exist, and they re-resolve per palette/theme. Color the grouping so the categories — and the boundaries between them — read at a glance. **Buckets, not name tags — never 1:1.** A tag group must have _fewer_ values than it has members: each color should bucket two or more items so the palette compresses the diagram into a few meaningful kinds (aim for ~2–4 categories, and keep distinct colors well under half the item count). If you find yourself giving nearly every item its own value, you've enumerated, not categorized — merge the singletons up a level until each color groups at least two (a `cache` and a `database` are both `datastore`; a caller and a gateway are both `client`; two microservices are both `service`). One color per item is the same visual noise as random colors — the grouping only earns its place when a color means "these belong together." Leave items uncolored only when they genuinely form a single undifferentiated kind, or the user asked for no color.
-<!-- CATEGORIZE end -->
+  <!-- CATEGORIZE end -->
+  <!-- COMMENTS start -->
+- **Keep comment lines under 40 characters.** DGMO source runs narrow and terse, so a long `//` line takes much editor width. Add a comment only when it says something the source does not. If it needs more than 40 characters, break it across several `//` lines rather than writing one long line.
+<!-- COMMENTS end -->
 - **Keep labels short.** A few words per node. Move detail into notes or metadata, never a full sentence inside a label.
 - **Let the defaults show.** Don't add `no-*` opt-outs unless the user asked to hide or disable something — they strip helpful labels, values, and color.
 - **Pick a fitting direction.** Top-to-bottom for hierarchies and processes; left-to-right for pipelines and flows (where the type supports a direction).
@@ -141,31 +144,57 @@ _The most common types, inline so you can generate them without a fetch. For the
 #### journey-map
 
 ```dgmo
-journey-map A Cabin Boy's First Voyage
+journey-map The Quartermaster's Long Count
 
-persona Squidlips Sam color: blue
-  Greenhorn cabin boy, first time at sea
-  Sworn to the crew but quietly terrified
+persona Quartermaster color: orange
+  Keeps the ledger and the peace
+  Trusts no one, counts everything
 
-[Signing On]
-  Sign the articles score: 4, emotion: Hopeful
-    description: Captain reads the code aloud — pay shares, no women aboard, lights out at 8
+tag Place as pl
+  Hold blue
+  Cabin purple
+  Ashore green
 
-[The Tempest]
-  Caught in a squall off the reef score: 1, emotion: Terrified
-    pain: Two crewmates lost overboard before dawn
-    thought: Maybe the merchant fleet wasn't so bad after all
-  Dawn, and she still floats score: 3, emotion: Relieved
+[Setting Out]
+  Inventory the hold score: 3, emotion: Careful, pl: Hold
+    description: 40 casks counted in 2 hours
+    pain: Manifest and hold disagree
+    opportunity: Chalk-mark every counted cask
+    thought: Short one cask of rum
+  Draft the articles score: 4, emotion: Satisfied, pl: Cabin
+    description: 31 hands signed by dawn
+    pain: Two sailors sign with crosses
+    opportunity: Read each clause aloud
+    thought: Fair shares for all
 
-[The Prize]
-  Strike the colors score: 5, emotion: Triumphant
-    description: Heavy with silver from the Veracruz mines
+[The Plunder]
+  Weigh the silver score: 5, emotion: Gleeful, pl: Hold
+    description: 900 pounds, 3 weighings
+    pain: Scale sticks in rough seas
+    opportunity: Weigh twice, witness each count
+    thought: Heavier than hoped!
+  Crew demands extra shares score: 1, emotion: Furious, pl: Cabin
+    description: 12 hands demand a second share
+    pain: The Bosun wants double
+    opportunity: Offer bonus pay for watch duty
+    thought: Mutiny over maths
+  Cook the books score: 2, emotion: Uneasy, pl: Cabin
+    description: 2 ledgers, 1 hidden
+    pain: Smudged ink gives it away
+    opportunity: Burn the second set
+    thought: Nobody counts better
 
-[Homecoming]
-  Bury a share on the island score: 5, emotion: Proud
-    thought: Three doubloons hidden where only he can find them
-  Back to the Rusty Anchor score: 4, emotion: Content
-    opportunity: Next time he signs on as a full hand, not a boy
+[Landfall]
+  Split the treasure score: 4, emotion: Relieved, pl: Ashore
+    description: 1 quay, 31 shares, 0 disputes
+    pain: Harbour clerk wants a cut
+    opportunity: Seal each share in a pouch
+    thought: Every coin accounted
+  Pay off the crew score: 5, emotion: Proud, pl: Ashore
+    description: 31 handshakes by sundown
+    pain: One sailor owes the cook
+    opportunity: Offer a berth next run
+    thought: Fair is fair
 ```
 #### c4
 
@@ -246,107 +275,111 @@ ports
 ```dgmo
 class Ship Class Hierarchy
 
-interface Vessel
+Vessel [abstract] blue
+  # name: string
   + sail(): void
+
+Ship extends Vessel
+  # crew: number
   + anchor(): void
 
-abstract Ship implements Vessel
-  # name: string
-  # crew: number
-  + getName(): string
-
-Galleon extends Ship
+Warship extends Ship red
   - cannons: number
   + fire(): void
 
-Sloop extends Ship
+Galleon extends Warship red
+  - treasureHold: number
+  + plunder(): void
+
+ManOWar extends Galleon red
+  - gunDecks: number
+  + broadside(): void
+
+Frigate extends Warship red
+  - speed: number
+  + chase(): void
+
+Sloop extends Ship green
   - speed: number
   + flee(): void
 
-enum ShipType
-  Galleon
+ShipType [enum]
   Sloop
-  Frigate
+  Galleon
+  ManOWar
 
 Ship
-  -> ShipType has type
+  -> ShipType : has type
 ```
 #### sequence
 
 ```dgmo
-sequence Treasure Hunt App
+sequence Raid on Port Royal
 
-tag Concern as c
-  Search blue
-  Claims green
-  Notifications orange
+tag Phase as p
+  Scout blue
+  Plunder green
+  Danger red
 
-User is an actor
+Captain is an actor
+Navigator is an actor
 
-[Treasure Service]
-  TreasureAPI
-  MapDB is a database
-  NotifyQueue is a queue
+[Flagship]
+  Spyglass
+  Cannons
+  Hold is a database
 
-User -Search nearby loot-> WebApp
-WebApp -GET /treasures?nearby-> TreasureAPI c: Search
-TreasureAPI -Find within 5nm-> MapDB c: Search
-note
-  - check location
-  - use compass
-MapDB -3 results-> TreasureAPI
-TreasureAPI -locations-> WebApp
-WebApp -Show treasure map-> User
+[Port]
+  Harbor
+  Fort
 
-== Claim ==
+Captain ~Set course~> Navigator p: Scout
+Navigator ~Plot route~> Spyglass p: Scout
+Spyglass ~Fort sighted~> Captain p: Scout
 
-User -Claim chest #42-> WebApp
-WebApp -POST /claim-> TreasureAPI c: Claims
-if chest available
-  TreasureAPI -Set status = claimed-> MapDB c: Claims
-  MapDB -OK-> TreasureAPI
-  TreasureAPI ~treasure.claimed~> NotifyQueue c: Notifications
-  TreasureAPI -Claim accepted-> WebApp
-  WebApp -500 doubloons earned!-> User
+== Engage ==
+
+Captain -Fire at will-> Cannons p: Danger
+Cannons -Broadside-> Fort p: Danger
+if fort returns fire
+  Fort -Cannonball-> Cannons p: Danger
+  Cannons -Hull damaged-> Captain p: Danger
 else
-  TreasureAPI -409 Already claimed-> WebApp
-  WebApp -Too slow, matey!-> User
+  Fort -Surrender-> Harbor p: Plunder
+
+== Plunder ==
+
+Captain -Load the loot-> Hold p: Plunder
+Hold -Stored-> Captain p: Plunder
 ```
 #### state
 
 ```dgmo
 state Ship Battle Lifecycle
+direction-tb
+
+tag Stance as s
+  Calm blue
+  Attack red
+  Cunning orange
+  Spoils green
+  Doom gray
 
 [*] -> Sailing
-
-Sailing
-  -enemy spotted-> BattleStations
-
-[Losses] gray
-  Captured -> [*]
-  Sinking -> [*]
-
-[Aftermath] teal
-  Victorious
-    -loot taken-> Sailing
-
-  Retreating
-    -escaped-> Sailing
-    -caught-> Captured
-
-[Combat] red
-  Engaging
-    -alongside-> Boarding
-    -hull breach-> Sinking
-    -outgunned-> Retreating
-
-  Boarding
-    -crew wins-> Victorious
-    -crew loses-> Captured
-
-BattleStations
-  -in range-> Engaging
-  -enemy retreats-> Sailing
+Sailing s: Calm
+  -enemy spotted-> Engaging
+Engaging s: Attack
+  -boarders ready-> Boarding
+  -outgunned-> Fleeing
+Boarding s: Attack
+  -crew wins-> Plundering
+  -crew loses-> Captured
+Fleeing s: Cunning
+  -escaped-> Sailing
+Plundering s: Spoils
+  -loot taken-> Sailing
+Captured s: Doom
+  -> [*]
 ```
 #### infra
 
