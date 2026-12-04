@@ -21,8 +21,8 @@
   },
   "devDependencies": {
     "@diagrammo/dgmo-mcp": "0.29.21",
-    "@types/node": "^24.0.0",
-    "typescript": "^6.0.2",
-    "vitest": "^4.1.4"
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
   }
 }
