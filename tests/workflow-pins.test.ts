@@ -38,6 +38,19 @@ describe('workflow action pins', () => {
     expect(unpinned).toEqual([]);
   });
 
+  // The floor a taken major update leaves behind (diagrammo/diagrammo#2808), so
+  // a pin cannot slide back to the release before it.
+  it.each([
+    ['actions/checkout', 7],
+    ['actions/setup-node', 7],
+  ])('pins %s at major %i or later', (action, major) => {
+    const versions = uses
+      .filter(({ text }) => text.includes(`${action}@`))
+      .map(({ file, line, text }) => ({ at: `${file}:${line}`, major: Number(/#\s*v(\d+)/.exec(text)?.[1]) }));
+    expect(versions.length).toBeGreaterThan(0);
+    expect(versions.filter((v) => !(v.major >= major))).toEqual([]);
+  });
+
   it('has Dependabot keep the github-actions pins current', () => {
     const config = readFileSync(resolve(github, 'dependabot.yml'), 'utf8');
     expect(config).toMatch(/package-ecosystem:\s*['"]?github-actions['"]?/);
