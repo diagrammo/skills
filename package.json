@@ -20,7 +20,7 @@
     "prepare": "git config core.hooksPath .githooks 2>/dev/null || true"
   },
   "devDependencies": {
-    "@diagrammo/dgmo-mcp": "0.29.21",
+    "@diagrammo/dgmo-mcp": "0.29.22",
     "@types/node": "^26.6.11",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
