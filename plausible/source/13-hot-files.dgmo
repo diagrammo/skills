@@ -1,54 +1,54 @@
 scatter Hot files: size against edits
-// From: measurements.json edits
-x-label Lines in file
-y-label Commits touching the file (last 12 months)
+// From: measurements.json edits. Names are shortened, both axes are log scales
+x-axis Lines in file 50..4000 log
+y-axis Commits touching the file (last 12 months) 5..70 log
 size-label Bytes
 
 [(root)] yellow
-  CHANGELOG.md 719 64 45893
-  mix.exs 253 32 8727
+  CHANGELOG 721 60 46152
+  mix 256 29 8884
 [lib] blue
-  router.ex 776 53 27336
-  api/stats_controller.ex 431 36 12898
-  generic.ex 1286 30 36726
-  live/sites.ex 1153 25 39489
-  stats/query_builder.ex 550 21 16808
-  controllers/stats_controller.ex 480 19 17239
-  query.ex 232 15 6389
-  billing.ex 451 15 15112
-  team_setup.ex 479 14 15552
-  stats.html.heex 94 14 4590
-  application.ex 442 13 14448
-  plausible/sites.ex 558 12 16016
-  api_query_parser.ex 391 12 12661
-  expression.ex 512 12 16127
-  sql/query_builder.ex 282 12 8402
+  router 767 60 27378
+  api/stats_controller 417 35 12549
+  generic 1289 28 37021
+  live/sites 1153 19 39492
+  application 436 18 14389
+  teams/billing 815 17 25112
+  billing/billing 571 16 19051
+  controllers/stats_controller 480 16 17239
+  query 225 15 6288
+  settings_controller 532 14 15897
+  team_setup 479 14 15552
+  plausible/sites 580 13 16707
+  mcp_controller 252 13 8083
+  email 771 13 23286
+  layout_view 256 13 7714
 [.github] gray
-  elixir.yml 310 33 11357
-  tracker.yml 75 15 2446
-  build-private-images-ghcr.yml 98 14 3652
-  build-public-images-ghcr.yml 129 13 4193
-  tracker-script-npm-release.yml 82 12 3426
+  elixir 321 31 11949
+  build-private 98 15 3652
+  build-public 129 12 4193
+  tracker-npm-release 82 12 3426
+  tracker 75 12 2446
 [test] green
-  stats/exploration_test.exs 1606 27 53345
-  site_controller_test.exs 2048 21 67597
-  sites_test.exs 1123 18 37166
-  settings_controller_test.exs 2366 17 73239
-  stats_controller_test.exs 1144 16 41836
-  goals_test.exs 893 15 28494
-  teams_test.exs 1405 14 47001
-  stats_controller/exploration_test.exs 508 13 16621
+  stats/exploration_test 1606 28 53372
+  settings_controller_test 2470 26 77228
+  site_controller_test 2043 19 67582
+  teams_test 1749 17 58909
+  api exploration_test 508 13 16621
+  auth_controller_test 2202 13 71022
+  stats_controller_test 1144 13 41836
+  email_test 718 13 24929
 [config] orange
-  runtime.exs 1152 23 36820
-  config.exs 97 13 2986
+  runtime 1167 27 37076
+  config 99 14 3072
+  test 85 12 2371
 [extra] purple
-  exploration.ex 613 20 18789
-  form.ex 673 12 19089
+  exploration 613 20 18789
 [e2e] teal
-  fixtures.ts 595 16 14219
-  behaviours.spec.ts 1182 12 31675
-  breakdowns.spec.ts 1951 12 51721
+  fixtures 591 17 14112
+  behaviours.spec 1182 12 31675
+  breakdowns.spec 1951 12 51721
 [assets] red
-  app.css 452 15 12908
-  live_socket.js 99 13 3034
-  index-breakdown.tsx 594 12 16911
+  app 452 14 12908
+  index-breakdown 594 12 16911
+  app-context-providers 119 12 3821

@@ -1,5 +1,5 @@
 sitemap Plausible routes
-// From: lib/plausible_web/router.ex:443-500 (auth), :514-528 (shared links), :529-591 (/settings), :606-786 (sites, billing, stats), :289-440 (APIs)
+// From: lib/plausible_web/router.ex:435-488 (auth), :519-524 (shared links), :526-586 (/settings), :598-766 (sites, billing, stats), :280-433 (APIs), :506-517 (MCP)
 tag Access as a
   Public green
   Member blue
@@ -17,7 +17,7 @@ Landing a: Public
   Login a: Public
     description: get "/login"
   Shared dashboard a: Public
-    description: get "/share/:domain/*path"
+    description: get `/share/:domain/*path`
 
 [Account]
   Sites a: Member
@@ -30,11 +30,11 @@ Landing a: Public
   Installation a: Member
     description: live "/:domain/installation"
   Site dashboard a: Member
-    description: get "/:domain" and "/:domain/*path"
+    description: get `/:domain` and `/:domain/*path`
   Site settings a: Member
-    description: "/:domain/settings/*" general, goals, funnels, shields, imports-exports
+    description: `/:domain/settings/*` general, goals, shields, imports-exports, funnels (enterprise)
   User settings a: Member
-    description: "/settings/*" preferences, security, guest-sites, api-keys, connected-apps, team
+    description: `/settings/*` preferences, security, guest-sites, api-keys, connected-apps, team
   Billing a: Member
     description: "/billing/choose-plan" and "/settings/billing/subscription"
 
@@ -49,3 +49,5 @@ Landing a: Public
     description: "/api/v1/sites", enterprise build only (inside on_ee)
   Plugins API a: API
     description: "/api/plugins/v1"
+  MCP server a: API
+    description: POST "/mcp", two tools: list_sites and query_stats

@@ -2,34 +2,34 @@ treemap Lines of code by directory
 // From: measurements.json sizes
 fixture 308671
 test
-  plausible_web 84582
-  plausible 48547
-  workers 5433
-  support 3461
+  plausible_web 87796
+  plausible 52543
+  workers 5440
+  support 4106
   e2e 363
 priv
   ua_inspector 67720
-  (files in this directory) 5289
+  (files in this directory) 5625
   ref_inspector 4211
-  repo 3177
+  repo 3179
   data_migrations 645
-  json-schemas 533
+  json-schemas 522
   ingest_repo 366
 lib
-  plausible_web 34402
-  plausible 33782
-  workers 2223
-  mix 996
+  plausible 36219
+  plausible_web 35530
+  workers 2235
   plausible/exports.ex 715
   (files in this directory) 657
-  plausible/sites.ex 558
-  plausible/teams.ex 516
-  plausible/oauth.ex 495
-  plausible/application.ex 442
+  plausible/sites.ex 580
+  plausible/oauth.ex 559
+  plausible/teams.ex 507
+  plausible/application.ex 436
   plausible/team_deletion_schedules.ex 388
+  mix 349
   plausible/goal.ex 330
 assets
-  js 34171
+  js 34207
   data 1006
   css 851
 tracker
@@ -40,11 +40,11 @@ tracker
   installation_support 575
   npm_package 380
 extra
-  lib 14840
+  lib 14836
 e2e
-  tests 9402
-(repo root files) 2657
-config 1612
+  tests 9635
+(repo root files) 2666
+config 1650
 .github
-  workflows 1242
-(other) 11969
+  workflows 1228
+(other) 13092

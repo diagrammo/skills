@@ -11,8 +11,8 @@ direction-tb
 <Session found for event?> -yes-> [Update session: pageviews, exit page, duration, bounce]
 <Session found for event?> -no-> [Create new session from event]
 [Refresh session cache timestamp] -> (Session returned)
-[Update session: pageviews, exit page, duration, bounce] -> [Write old row with sign -1 and new row with sign 1]
-[Write old row with sign -1 and new row with sign 1] -> [Put session in cache]
+[Update session: pageviews, exit page, duration, bounce] -> [Write old row with sign −1 and new row with sign 1]
+[Write old row with sign −1 and new row with sign 1] -> [Put session in cache]
 [Create new session from event] -> [Write new row with sign 1]
 [Write new row with sign 1] -> [Put session in cache]
 [Put session in cache] -> (Session returned)

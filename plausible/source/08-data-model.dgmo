@@ -1,6 +1,6 @@
 er Data model across Postgres and ClickHouse
-// From: lib/plausible/site.ex:16, lib/plausible/teams/team.ex:48, lib/plausible/auth/user.ex:29, lib/plausible/teams/membership.ex:16,
-// lib/plausible/goal.ex:19, lib/plausible/billing/subscription.ex:24, lib/plausible/imported/site_import.ex:18,
+// From: lib/plausible/site.ex:16, lib/plausible/teams/team.ex:48, lib/plausible/auth/user.ex:30, lib/plausible/teams/membership.ex:16,
+// lib/plausible/goal.ex:19, lib/plausible/billing/paddle_classic/subscription.ex:28, lib/plausible/billing/paddle_billing/subscription.ex:28, lib/plausible/imported/site_import.ex:18,
 // lib/plausible/clickhouse_event_v2.ex:10, lib/plausible/clickhouse_session_v2.ex:36
 tag Store as s
   Postgres blue
@@ -11,9 +11,11 @@ teams s: Postgres
   name string
   locked boolean
   accept_traffic_until date
+  billing_customer_id string
   1-has-* sites
   1-has-* team_memberships
-  1-has-1 subscriptions
+  1-has-* subscriptions
+  1-has-? billing_subscriptions
 users s: Postgres
   id int pk
   email string
@@ -28,6 +30,11 @@ subscriptions s: Postgres
   id int pk
   status enum
   paddle_subscription_id string
+  team_id int fk
+billing_subscriptions s: Postgres
+  id int pk
+  status enum
+  billing_subscription_id string
   team_id int fk
 sites s: Postgres
   id int pk

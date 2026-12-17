@@ -4,8 +4,8 @@
       "slug": "plausible",
       "name": "Plausible Analytics",
       "repo": "https://github.com/plausible/analytics",
-      "commit": "0c3903a9411dd20349b929cd6b9db812dc797690",
-      "date": "2026-11-10",
+      "commit": "e1516e50c96eaa62f4474ab242b31fbee4300775",
+      "date": "2026-12-17",
       "about": "A web analytics server in Elixir, with a React dashboard."
     },
     {

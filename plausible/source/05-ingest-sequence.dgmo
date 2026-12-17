@@ -30,6 +30,8 @@ note right of Ingestion.Event
   source info, salts, user id, validate.
   The first step to drop the event halts it.
 Ingestion.Event -persist_event-> Persistor.Embedded
+note right of Persistor.Embedded
+  The default backend of Ingestion.Persistor.
 Persistor.Embedded -on_event-> Session.CacheStore
 Session.CacheStore -dispatch by user_id-> Session.Balancer
 Session.Balancer -find or create session-> Session.CacheStore

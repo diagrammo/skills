@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-10T16:46:31.366Z",
+  "generatedAt": "2026-12-17T15:23:22.239Z",
   "repo": {
     "name": "showcase-scratch-plausible",
     "git": true,
     "shallow": false,
-    "commit": "0c3903a9411dd20349b929cd6b9db812dc797690"
+    "commit": "e1516e50c96eaa62f4474ab242b31fbee4300775"
   },
   "limits": {
     "sizes": {
@@ -41,12 +41,12 @@
   "sizes": {
     "chart": "treemap",
     "total": {
-      "files": 2141,
-      "bytes": 20271757,
-      "lines": 715880
+      "files": 2209,
+      "bytes": 20691767,
+      "lines": 728491
     },
     "rolledUp": true,
-    "rollUpNote": "2141 files rolled up to 444 boxes, two directory levels deep; lib/plausible, lib/plausible_web/templates/email, priv/ingest_repo/migrations, priv/repo/migrations hold more than 40 files of their own, shown as files. The smallest 405 are shown as \"(other)\".",
+    "rollUpNote": "2209 files rolled up to 460 boxes, two directory levels deep; lib/plausible, lib/plausible_web/templates/email, priv/ingest_repo/migrations, priv/repo/migrations hold more than 40 files of their own, shown as files. The smallest 421 are shown as \"(other)\".",
     "entries": [
       {
         "path": "fixture",
@@ -56,9 +56,9 @@
       },
       {
         "path": "test/plausible_web",
-        "bytes": 2726387,
-        "lines": 84582,
-        "files": 232
+        "bytes": 2837395,
+        "lines": 87796,
+        "files": 237
       },
       {
         "path": "priv/ua_inspector",
@@ -68,27 +68,27 @@
       },
       {
         "path": "test/plausible",
-        "bytes": 1647598,
-        "lines": 48547,
-        "files": 175
-      },
-      {
-        "path": "lib/plausible_web",
-        "bytes": 1093083,
-        "lines": 34402,
-        "files": 270
-      },
-      {
-        "path": "assets/js",
-        "bytes": 996911,
-        "lines": 34171,
-        "files": 221
+        "bytes": 1781939,
+        "lines": 52543,
+        "files": 187
       },
       {
         "path": "lib/plausible",
-        "bytes": 1022775,
-        "lines": 33782,
-        "files": 242
+        "bytes": 1101059,
+        "lines": 36219,
+        "files": 253
+      },
+      {
+        "path": "lib/plausible_web",
+        "bytes": 1132162,
+        "lines": 35530,
+        "files": 282
+      },
+      {
+        "path": "assets/js",
+        "bytes": 997423,
+        "lines": 34207,
+        "files": 221
       },
       {
         "path": "tracker/test",
@@ -98,9 +98,9 @@
       },
       {
         "path": "extra/lib",
-        "bytes": 444884,
-        "lines": 14840,
-        "files": 109
+        "bytes": 446783,
+        "lines": 14836,
+        "files": 116
       },
       {
         "path": "tracker/compiler",
@@ -110,21 +110,21 @@
       },
       {
         "path": "e2e/tests",
-        "bytes": 265057,
-        "lines": 9402,
-        "files": 16
-      },
-      {
-        "path": "test/workers",
-        "bytes": 176718,
-        "lines": 5433,
-        "files": 26
+        "bytes": 273534,
+        "lines": 9635,
+        "files": 18
       },
       {
         "path": "priv",
-        "bytes": 170749,
-        "lines": 5289,
-        "files": 25
+        "bytes": 175550,
+        "lines": 5625,
+        "files": 27
+      },
+      {
+        "path": "test/workers",
+        "bytes": 176856,
+        "lines": 5440,
+        "files": 26
       },
       {
         "path": "priv/ref_inspector",
@@ -134,38 +134,38 @@
       },
       {
         "path": "test/support",
-        "bytes": 97221,
-        "lines": 3461,
-        "files": 27
+        "bytes": 116910,
+        "lines": 4106,
+        "files": 33
       },
       {
         "path": "priv/repo",
-        "bytes": 91414,
-        "lines": 3177,
+        "bytes": 91459,
+        "lines": 3179,
         "files": 2
       },
       {
         "path": ".",
-        "bytes": 135802,
-        "lines": 2657,
+        "bytes": 136330,
+        "lines": 2666,
         "files": 18
       },
       {
         "path": "lib/workers",
-        "bytes": 62609,
-        "lines": 2223,
+        "bytes": 62797,
+        "lines": 2235,
         "files": 27
       },
       {
         "path": "config",
-        "bytes": 50914,
-        "lines": 1612,
+        "bytes": 52241,
+        "lines": 1650,
         "files": 16
       },
       {
         "path": ".github/workflows",
-        "bytes": 42835,
-        "lines": 1242,
+        "bytes": 42282,
+        "lines": 1228,
         "files": 15
       },
       {
@@ -173,12 +173,6 @@
         "bytes": 10291,
         "lines": 1006,
         "files": 1
-      },
-      {
-        "path": "lib/mix",
-        "bytes": 31338,
-        "lines": 996,
-        "files": 12
       },
       {
         "path": "tracker/src",
@@ -200,7 +194,7 @@
       },
       {
         "path": "lib",
-        "bytes": 17366,
+        "bytes": 17408,
         "lines": 657,
         "files": 5
       },
@@ -217,44 +211,44 @@
         "files": 12
       },
       {
+        "path": "lib/plausible/sites.ex",
+        "bytes": 16707,
+        "lines": 580,
+        "files": 1
+      },
+      {
         "path": "tracker/installation_support",
         "bytes": 16029,
         "lines": 575,
         "files": 10
       },
       {
-        "path": "lib/plausible/sites.ex",
-        "bytes": 16016,
-        "lines": 558,
+        "path": "lib/plausible/oauth.ex",
+        "bytes": 19668,
+        "lines": 559,
         "files": 1
       },
       {
         "path": "priv/json-schemas",
-        "bytes": 15180,
-        "lines": 533,
+        "bytes": 14805,
+        "lines": 522,
         "files": 1
       },
       {
         "path": "lib/plausible/teams.ex",
-        "bytes": 13780,
-        "lines": 516,
-        "files": 1
-      },
-      {
-        "path": "lib/plausible/oauth.ex",
-        "bytes": 17565,
-        "lines": 495,
+        "bytes": 13485,
+        "lines": 507,
         "files": 1
       },
       {
         "path": "lib/plausible/application.ex",
-        "bytes": 14448,
-        "lines": 442,
+        "bytes": 14389,
+        "lines": 436,
         "files": 1
       },
       {
         "path": "lib/plausible/team_deletion_schedules.ex",
-        "bytes": 12189,
+        "bytes": 12171,
         "lines": 388,
         "files": 1
       },
@@ -277,6 +271,12 @@
         "files": 1
       },
       {
+        "path": "lib/mix",
+        "bytes": 10035,
+        "lines": 349,
+        "files": 7
+      },
+      {
         "path": "lib/plausible/goal.ex",
         "bytes": 9260,
         "lines": 330,
@@ -284,9 +284,9 @@
       },
       {
         "path": "(other)",
-        "bytes": 992146,
-        "lines": 11969,
-        "files": 494
+        "bytes": 1031607,
+        "lines": 13092,
+        "files": 510
       }
     ]
   },
@@ -297,27 +297,27 @@
     "slices": [
       {
         "language": "JSON",
-        "files": 51,
-        "lines": 324992,
-        "bytes": 6569941
+        "files": 53,
+        "lines": 325321,
+        "bytes": 6574535
       },
       {
         "language": "Elixir",
-        "files": 1323,
-        "lines": 240084,
-        "bytes": 7623462
+        "files": 1386,
+        "lines": 251877,
+        "bytes": 8020894
       },
       {
         "language": "YAML",
-        "files": 51,
-        "lines": 73311,
-        "bytes": 1944035
+        "files": 52,
+        "lines": 73361,
+        "bytes": 1946826
       },
       {
         "language": "TypeScript",
-        "files": 238,
-        "lines": 47982,
-        "bytes": 1381249
+        "files": 239,
+        "lines": 48197,
+        "bytes": 1387205
       },
       {
         "language": "HTML",
@@ -328,30 +328,25 @@
       {
         "language": "Other",
         "files": 103,
-        "lines": 12091,
-        "bytes": 428298
+        "lines": 12095,
+        "bytes": 428655
       }
     ],
     "unclassified": {
-      "files": 353,
-      "bytes": 1859969
+      "files": 354,
+      "bytes": 1868849
     }
   },
   "history": {
     "chart": "event-line",
     "available": true,
-    "commits": 4476,
+    "commits": 4596,
     "firstCommit": "2019-09-02T12:29:19+01:00",
-    "lastCommit": "2026-11-10T12:21:54Z",
-    "tagCount": 671,
+    "lastCommit": "2026-12-17T13:41:30Z",
+    "tagCount": 672,
     "rolledUp": true,
-    "rollUpNote": "Only the newest 15 of 671 tags are shown.",
+    "rollUpNote": "Only the newest 15 of 672 tags are shown.",
     "tags": [
-      {
-        "name": "v3.0.0-rc.0",
-        "date": "2025-04-08T08:23:43Z",
-        "sha": "de1bde4529eb06e9420cc2257bf42d7d1f9ce859"
-      },
       {
         "name": "v3.0.0-rc.1",
         "date": "2025-04-08T11:11:41+02:00",
@@ -421,6 +416,11 @@
         "name": "v3.2.1",
         "date": "2026-05-15T10:14:39+01:00",
         "sha": "e4f5a87a5570bd61605217e7ceb376636db8eddb"
+      },
+      {
+        "name": "v3.2.2",
+        "date": "2026-11-23T14:48:55Z",
+        "sha": "8ace1f34f6ebc1d6257ffdc6f9e5a16b6728045c"
       }
     ],
     "largestCommits": [
@@ -465,78 +465,66 @@
     "chart": "scatter",
     "available": true,
     "window": {
-      "since": "2025-11-10T12:21:54.000Z",
-      "until": "2026-11-10T12:21:54.000Z"
+      "since": "2025-12-17T13:41:30.000Z",
+      "until": "2026-12-17T13:41:30.000Z"
     },
-    "editedFiles": 1270,
+    "editedFiles": 1290,
     "rolledUp": true,
-    "rollUpNote": "Only the 40 most edited of 1270 edited files are shown.",
+    "rollUpNote": "Only the 40 most edited of 1290 edited files are shown.",
     "files": [
       {
         "path": "CHANGELOG.md",
-        "edits": 64,
-        "bytes": 45893,
-        "lines": 719
+        "edits": 60,
+        "bytes": 46152,
+        "lines": 721
       },
       {
         "path": "lib/plausible_web/router.ex",
-        "edits": 53,
-        "bytes": 27336,
-        "lines": 776
+        "edits": 60,
+        "bytes": 27378,
+        "lines": 767
       },
       {
         "path": "lib/plausible_web/controllers/api/stats_controller.ex",
-        "edits": 36,
-        "bytes": 12898,
-        "lines": 431
+        "edits": 35,
+        "bytes": 12549,
+        "lines": 417
       },
       {
         "path": ".github/workflows/elixir.yml",
-        "edits": 33,
-        "bytes": 11357,
-        "lines": 310
+        "edits": 31,
+        "bytes": 11949,
+        "lines": 321
       },
       {
         "path": "mix.exs",
-        "edits": 32,
-        "bytes": 8727,
-        "lines": 253
+        "edits": 29,
+        "bytes": 8884,
+        "lines": 256
       },
       {
         "path": "lib/plausible_web/components/generic.ex",
-        "edits": 30,
-        "bytes": 36726,
-        "lines": 1286
+        "edits": 28,
+        "bytes": 37021,
+        "lines": 1289
       },
       {
         "path": "test/plausible/stats/exploration_test.exs",
-        "edits": 27,
-        "bytes": 53345,
+        "edits": 28,
+        "bytes": 53372,
         "lines": 1606
       },
       {
-        "path": "lib/plausible_web/live/sites.ex",
-        "edits": 25,
-        "bytes": 39489,
-        "lines": 1153
-      },
-      {
         "path": "config/runtime.exs",
-        "edits": 23,
-        "bytes": 36820,
-        "lines": 1152
+        "edits": 27,
+        "bytes": 37076,
+        "lines": 1167
       },
       {
-        "path": "lib/plausible/stats/query_builder.ex",
-        "edits": 21,
-        "bytes": 16808,
-        "lines": 550
-      },
-      {
-        "path": "test/plausible_web/controllers/site_controller_test.exs",
-        "edits": 21,
-        "bytes": 67597,
-        "lines": 2048
+        "path": "test/plausible_web/controllers/settings_controller_test.exs",
+        "edits": 26,
+        "bytes": 77228,
+        "lines": 2470
       },
       {
         "path": "extra/lib/plausible/stats/exploration.ex",
@@ -545,70 +533,82 @@
         "lines": 613
       },
       {
-        "path": "lib/plausible_web/controllers/stats_controller.ex",
+        "path": "lib/plausible_web/live/sites.ex",
         "edits": 19,
+        "bytes": 39492,
+        "lines": 1153
+      },
+      {
+        "path": "test/plausible_web/controllers/site_controller_test.exs",
+        "edits": 19,
+        "bytes": 67582,
+        "lines": 2043
+      },
+      {
+        "path": "lib/plausible/application.ex",
+        "edits": 18,
+        "bytes": 14389,
+        "lines": 436
+      },
+      {
+        "path": "e2e/tests/fixtures.ts",
+        "edits": 17,
+        "bytes": 14112,
+        "lines": 591
+      },
+      {
+        "path": "lib/plausible/teams/billing.ex",
+        "edits": 17,
+        "bytes": 25112,
+        "lines": 815
+      },
+      {
+        "path": "test/plausible_web/live/customer_support/teams_test.exs",
+        "edits": 17,
+        "bytes": 58909,
+        "lines": 1749
+      },
+      {
+        "path": "lib/plausible_web/components/billing/billing.ex",
+        "edits": 16,
+        "bytes": 19051,
+        "lines": 571
+      },
+      {
+        "path": "lib/plausible_web/controllers/stats_controller.ex",
+        "edits": 16,
         "bytes": 17239,
         "lines": 480
       },
       {
-        "path": "test/plausible_web/live/sites_test.exs",
-        "edits": 18,
-        "bytes": 37166,
-        "lines": 1123
-      },
-      {
-        "path": "test/plausible_web/controllers/settings_controller_test.exs",
-        "edits": 17,
-        "bytes": 73239,
-        "lines": 2366
-      },
-      {
-        "path": "e2e/tests/fixtures.ts",
-        "edits": 16,
-        "bytes": 14219,
-        "lines": 595
-      },
-      {
-        "path": "test/plausible_web/controllers/stats_controller_test.exs",
-        "edits": 16,
-        "bytes": 41836,
-        "lines": 1144
-      },
-      {
-        "path": ".github/workflows/tracker.yml",
+        "path": ".github/workflows/build-private-images-ghcr.yml",
         "edits": 15,
-        "bytes": 2446,
-        "lines": 75
-      },
-      {
-        "path": "assets/css/app.css",
-        "edits": 15,
-        "bytes": 12908,
-        "lines": 452
+        "bytes": 3652,
+        "lines": 98
       },
       {
         "path": "lib/plausible/stats/query.ex",
         "edits": 15,
-        "bytes": 6389,
-        "lines": 232
+        "bytes": 6288,
+        "lines": 225
       },
       {
-        "path": "lib/plausible_web/components/billing/billing.ex",
-        "edits": 15,
-        "bytes": 15112,
-        "lines": 451
-      },
-      {
-        "path": "test/plausible/goals_test.exs",
-        "edits": 15,
-        "bytes": 28494,
-        "lines": 893
-      },
-      {
-        "path": ".github/workflows/build-private-images-ghcr.yml",
+        "path": "assets/css/app.css",
         "edits": 14,
-        "bytes": 3652,
-        "lines": 98
+        "bytes": 12908,
+        "lines": 452
+      },
+      {
+        "path": "config/config.exs",
+        "edits": 14,
+        "bytes": 3072,
+        "lines": 99
+      },
+      {
+        "path": "lib/plausible_web/controllers/settings_controller.ex",
+        "edits": 14,
+        "bytes": 15897,
+        "lines": 532
       },
       {
         "path": "lib/plausible_web/live/team_setup.ex",
@@ -617,40 +617,28 @@
         "lines": 479
       },
       {
-        "path": "lib/plausible_web/templates/stats/stats.html.heex",
-        "edits": 14,
-        "bytes": 4590,
-        "lines": 94
-      },
-      {
-        "path": "test/plausible_web/live/customer_support/teams_test.exs",
-        "edits": 14,
-        "bytes": 47001,
-        "lines": 1405
-      },
-      {
-        "path": ".github/workflows/build-public-images-ghcr.yml",
+        "path": "lib/plausible/sites.ex",
         "edits": 13,
-        "bytes": 4193,
-        "lines": 129
+        "bytes": 16707,
+        "lines": 580
       },
       {
-        "path": "assets/js/liveview/live_socket.js",
+        "path": "lib/plausible_web/controllers/mcp/mcp_controller.ex",
         "edits": 13,
-        "bytes": 3034,
-        "lines": 99
+        "bytes": 8083,
+        "lines": 252
       },
       {
-        "path": "config/config.exs",
+        "path": "lib/plausible_web/email.ex",
         "edits": 13,
-        "bytes": 2986,
-        "lines": 97
+        "bytes": 23286,
+        "lines": 771
       },
       {
-        "path": "lib/plausible/application.ex",
+        "path": "lib/plausible_web/views/layout_view.ex",
         "edits": 13,
-        "bytes": 14448,
-        "lines": 442
+        "bytes": 7714,
+        "lines": 256
       },
       {
         "path": "test/plausible_web/controllers/api/stats_controller/exploration_test.exs",
@@ -659,16 +647,58 @@
         "lines": 508
       },
       {
+        "path": "test/plausible_web/controllers/auth_controller_test.exs",
+        "edits": 13,
+        "bytes": 71022,
+        "lines": 2202
+      },
+      {
+        "path": "test/plausible_web/controllers/stats_controller_test.exs",
+        "edits": 13,
+        "bytes": 41836,
+        "lines": 1144
+      },
+      {
+        "path": "test/plausible_web/email_test.exs",
+        "edits": 13,
+        "bytes": 24929,
+        "lines": 718
+      },
+      {
+        "path": ".github/workflows/build-public-images-ghcr.yml",
+        "edits": 12,
+        "bytes": 4193,
+        "lines": 129
+      },
+      {
         "path": ".github/workflows/tracker-script-npm-release.yml",
         "edits": 12,
         "bytes": 3426,
         "lines": 82
       },
       {
+        "path": ".github/workflows/tracker.yml",
+        "edits": 12,
+        "bytes": 2446,
+        "lines": 75
+      },
+      {
         "path": "assets/js/dashboard/stats/reports/index-breakdown.tsx",
         "edits": 12,
         "bytes": 16911,
         "lines": 594
+      },
+      {
+        "path": "assets/test-utils/app-context-providers.tsx",
+        "edits": 12,
+        "bytes": 3821,
+        "lines": 119
+      },
+      {
+        "path": "config/test.exs",
+        "edits": 12,
+        "bytes": 2371,
+        "lines": 85
       },
       {
         "path": "e2e/tests/dashboard/behaviours.spec.ts",
@@ -681,43 +711,13 @@
         "edits": 12,
         "bytes": 51721,
         "lines": 1951
-      },
-      {
-        "path": "extra/lib/plausible_web/live/funnel_settings/form.ex",
-        "edits": 12,
-        "bytes": 19089,
-        "lines": 673
-      },
-      {
-        "path": "lib/plausible/sites.ex",
-        "edits": 12,
-        "bytes": 16016,
-        "lines": 558
-      },
-      {
-        "path": "lib/plausible/stats/api_query_parser.ex",
-        "edits": 12,
-        "bytes": 12661,
-        "lines": 391
-      },
-      {
-        "path": "lib/plausible/stats/sql/expression.ex",
-        "edits": 12,
-        "bytes": 16127,
-        "lines": 512
-      },
-      {
-        "path": "lib/plausible/stats/sql/query_builder.ex",
-        "edits": 12,
-        "bytes": 8402,
-        "lines": 282
       }
     ]
   },
   "imports": {
     "chart": "arc",
     "rolledUp": true,
-    "rollUpNote": "1082 file imports rolled up to 191 links between 40 directories, up to 5 levels deep.",
+    "rollUpNote": "1085 file imports rolled up to 91 links between 29 directories, up to 4 levels deep.",
     "nodes": [
       "assets/data",
       "assets/js",
@@ -725,25 +725,13 @@
       "assets/js/dashboard/annotations",
       "assets/js/dashboard/components",
       "assets/js/dashboard/error",
-      "assets/js/dashboard/extra/exploration",
-      "assets/js/dashboard/extra/funnel",
+      "assets/js/dashboard/extra",
       "assets/js/dashboard/filtering",
       "assets/js/dashboard/hooks",
       "assets/js/dashboard/nav-menu",
-      "assets/js/dashboard/nav-menu/query-periods",
-      "assets/js/dashboard/nav-menu/segments",
       "assets/js/dashboard/navigation",
       "assets/js/dashboard/segments",
       "assets/js/dashboard/stats",
-      "assets/js/dashboard/stats/behaviours",
-      "assets/js/dashboard/stats/csv-export",
-      "assets/js/dashboard/stats/devices",
-      "assets/js/dashboard/stats/graph",
-      "assets/js/dashboard/stats/locations",
-      "assets/js/dashboard/stats/modals",
-      "assets/js/dashboard/stats/pages",
-      "assets/js/dashboard/stats/reports",
-      "assets/js/dashboard/stats/sources",
       "assets/js/dashboard/util",
       "assets/js/dashboard/verification",
       "assets/js/liveview",
@@ -751,6 +739,7 @@
       "assets/test-utils",
       "e2e/tests",
       "e2e/tests/dashboard",
+      "e2e/tests/mcp",
       "e2e/tests/site-settings",
       "tracker",
       "tracker/compiler",
@@ -762,14 +751,34 @@
     ],
     "edges": [
       {
+        "from": "assets/js/dashboard/stats",
+        "to": "assets/js/dashboard",
+        "count": 128
+      },
+      {
         "from": "tracker/test",
         "to": "tracker/test/support",
         "count": 65
       },
       {
-        "from": "assets/js/dashboard/stats/graph",
+        "from": "assets/js/dashboard/stats",
+        "to": "assets/js/dashboard/util",
+        "count": 56
+      },
+      {
+        "from": "assets/js/dashboard/nav-menu",
         "to": "assets/js/dashboard",
-        "count": 33
+        "count": 47
+      },
+      {
+        "from": "assets/js/dashboard/stats",
+        "to": "assets/js/dashboard/components",
+        "count": 29
+      },
+      {
+        "from": "assets/js/dashboard/nav-menu",
+        "to": "assets/js/dashboard/components",
+        "count": 24
       },
       {
         "from": "e2e/tests/dashboard",
@@ -777,28 +786,23 @@
         "count": 24
       },
       {
+        "from": "assets/js/dashboard",
+        "to": "assets/js/dashboard/stats",
+        "count": 21
+      },
+      {
         "from": "assets/js/dashboard/nav-menu",
-        "to": "assets/js/dashboard",
-        "count": 23
-      },
-      {
-        "from": "assets/js/dashboard/stats/behaviours",
-        "to": "assets/js/dashboard",
-        "count": 19
-      },
-      {
-        "from": "assets/js/dashboard/nav-menu/query-periods",
-        "to": "assets/js/dashboard",
-        "count": 18
-      },
-      {
-        "from": "assets/js/dashboard/stats/modals",
-        "to": "assets/js/dashboard",
+        "to": "assets/js/dashboard/util",
         "count": 17
       },
       {
+        "from": "assets/js/dashboard/extra",
+        "to": "assets/js/dashboard",
+        "count": 15
+      },
+      {
         "from": "assets/js/dashboard/nav-menu",
-        "to": "assets/js/dashboard/components",
+        "to": "assets/js/dashboard/filtering",
         "count": 15
       },
       {
@@ -807,19 +811,9 @@
         "count": 15
       },
       {
-        "from": "assets/js/dashboard/nav-menu",
-        "to": "assets/js/dashboard/util",
-        "count": 13
-      },
-      {
-        "from": "assets/js/dashboard/stats/locations",
-        "to": "assets/js/dashboard",
-        "count": 13
-      },
-      {
-        "from": "assets/js/dashboard/stats/sources",
-        "to": "assets/js/dashboard",
-        "count": 13
+        "from": "assets/js/dashboard/stats",
+        "to": "assets/js/dashboard/hooks",
+        "count": 12
       },
       {
         "from": "assets/js/dashboard/util",
@@ -832,18 +826,18 @@
         "count": 11
       },
       {
+        "from": "assets/js/dashboard/extra",
+        "to": "assets/js/dashboard/util",
+        "count": 11
+      },
+      {
         "from": "assets/js/dashboard/filtering",
         "to": "assets/js/dashboard",
         "count": 11
       },
       {
         "from": "assets/js/dashboard/nav-menu",
-        "to": "assets/js/dashboard/filtering",
-        "count": 11
-      },
-      {
-        "from": "assets/js/dashboard/stats/graph",
-        "to": "assets/js/dashboard/util",
+        "to": "assets/js/dashboard/navigation",
         "count": 11
       },
       {
@@ -862,43 +856,13 @@
         "count": 9
       },
       {
-        "from": "assets/js/dashboard/stats/behaviours",
-        "to": "assets/js/dashboard/stats/reports",
-        "count": 9
-      },
-      {
-        "from": "assets/js/dashboard/extra/exploration",
-        "to": "assets/js/dashboard",
-        "count": 8
-      },
-      {
-        "from": "assets/js/dashboard/stats/csv-export",
-        "to": "assets/js/dashboard",
-        "count": 8
-      },
-      {
-        "from": "assets/js/dashboard/stats/locations",
-        "to": "assets/js/dashboard/stats/reports",
-        "count": 8
-      },
-      {
         "from": "assets/js/dashboard/segments",
         "to": "assets/js/dashboard/filtering",
         "count": 7
       },
       {
-        "from": "assets/js/dashboard/stats/behaviours",
-        "to": "assets/js/dashboard/util",
-        "count": 7
-      },
-      {
-        "from": "assets/js/dashboard/stats/devices",
-        "to": "assets/js/dashboard",
-        "count": 7
-      },
-      {
-        "from": "assets/js/dashboard/stats/pages",
-        "to": "assets/js/dashboard",
+        "from": "assets/js/dashboard/stats",
+        "to": "assets/js/dashboard/navigation",
         "count": 7
       },
       {
@@ -917,13 +881,8 @@
         "count": 6
       },
       {
-        "from": "assets/js/dashboard/extra/exploration",
-        "to": "assets/js/dashboard/util",
-        "count": 6
-      },
-      {
-        "from": "assets/js/dashboard/extra/funnel",
-        "to": "assets/js/dashboard",
+        "from": "assets/js/dashboard/extra",
+        "to": "assets/js/dashboard/components",
         "count": 6
       },
       {
@@ -932,13 +891,8 @@
         "count": 6
       },
       {
-        "from": "assets/js/dashboard/nav-menu/segments",
-        "to": "assets/js/dashboard",
-        "count": 6
-      },
-      {
-        "from": "assets/js/dashboard/nav-menu/segments",
-        "to": "assets/js/dashboard/components",
+        "from": "assets/js/dashboard/nav-menu",
+        "to": "assets/test-utils",
         "count": 6
       },
       {
@@ -947,123 +901,23 @@
         "count": 6
       },
       {
-        "from": "assets/js/dashboard/stats/locations",
-        "to": "assets/js/dashboard/util",
-        "count": 6
-      },
-      {
-        "from": "assets/js/dashboard/stats/pages",
-        "to": "assets/js/dashboard/stats",
-        "count": 6
-      },
-      {
-        "from": "assets/js/dashboard/stats/sources",
-        "to": "assets/js/dashboard/stats",
-        "count": 6
-      },
-      {
-        "from": "assets/js/dashboard/stats/sources",
-        "to": "assets/js/dashboard/stats/reports",
-        "count": 6
-      },
-      {
-        "from": "assets/js/dashboard/stats/sources",
-        "to": "assets/js/dashboard/util",
-        "count": 6
-      },
-      {
-        "from": "assets/js/dashboard/stats",
-        "to": "assets/js/dashboard",
-        "count": 6
-      },
-      {
         "from": "assets/js/dashboard/components",
         "to": "assets/js/dashboard/util",
         "count": 5
       },
       {
-        "from": "assets/js/dashboard/extra/exploration",
-        "to": "assets/js/dashboard/components",
-        "count": 5
-      },
-      {
-        "from": "assets/js/dashboard/extra/funnel",
-        "to": "assets/js/dashboard/util",
-        "count": 5
-      },
-      {
-        "from": "assets/js/dashboard/nav-menu/segments",
-        "to": "assets/js/dashboard/navigation",
+        "from": "assets/js/dashboard/hooks",
+        "to": "assets/js/dashboard/stats",
         "count": 5
       },
       {
         "from": "assets/js/dashboard/nav-menu",
+        "to": "assets/js/dashboard/stats",
+        "count": 5
+      },
+      {
+        "from": "assets/js/dashboard/stats",
         "to": "assets/test-utils",
-        "count": 5
-      },
-      {
-        "from": "assets/js/dashboard/stats/behaviours",
-        "to": "assets/js/dashboard/components",
-        "count": 5
-      },
-      {
-        "from": "assets/js/dashboard/stats/devices",
-        "to": "assets/js/dashboard/stats",
-        "count": 5
-      },
-      {
-        "from": "assets/js/dashboard/stats/devices",
-        "to": "assets/js/dashboard/stats/reports",
-        "count": 5
-      },
-      {
-        "from": "assets/js/dashboard/stats/graph",
-        "to": "assets/js/dashboard/components",
-        "count": 5
-      },
-      {
-        "from": "assets/js/dashboard/stats/graph",
-        "to": "assets/js/dashboard/stats",
-        "count": 5
-      },
-      {
-        "from": "assets/js/dashboard/stats/modals",
-        "to": "assets/js/dashboard/components",
-        "count": 5
-      },
-      {
-        "from": "assets/js/dashboard/stats/modals",
-        "to": "assets/js/dashboard/stats/reports",
-        "count": 5
-      },
-      {
-        "from": "assets/js/dashboard/stats/modals",
-        "to": "assets/js/dashboard/util",
-        "count": 5
-      },
-      {
-        "from": "assets/js/dashboard/stats/pages",
-        "to": "assets/js/dashboard/stats/reports",
-        "count": 5
-      },
-      {
-        "from": "assets/js/dashboard/stats/pages",
-        "to": "assets/js/dashboard/util",
-        "count": 5
-      },
-      {
-        "from": "assets/js/dashboard/stats/reports",
-        "to": "assets/js/dashboard",
-        "count": 5
-      },
-      {
-        "from": "assets/js/dashboard/stats/reports",
-        "to": "assets/js/dashboard/stats",
-        "count": 5
-      },
-      {
-        "from": "assets/js/dashboard/stats/reports",
-        "to": "assets/js/dashboard/util",
         "count": 5
       },
       {
@@ -1082,53 +936,13 @@
         "count": 4
       },
       {
-        "from": "assets/js/dashboard/nav-menu/segments",
-        "to": "assets/js/dashboard/filtering",
-        "count": 4
-      },
-      {
-        "from": "assets/js/dashboard/stats/behaviours",
-        "to": "assets/js/dashboard/stats",
-        "count": 4
-      },
-      {
-        "from": "assets/js/dashboard/stats/csv-export",
-        "to": "assets/js/dashboard/util",
-        "count": 4
-      },
-      {
-        "from": "assets/js/dashboard/stats/graph",
-        "to": "assets/js/dashboard/annotations",
-        "count": 4
-      },
-      {
-        "from": "assets/js/dashboard/stats/graph",
-        "to": "assets/js/dashboard/stats/reports",
-        "count": 4
-      },
-      {
-        "from": "assets/js/dashboard/stats/modals",
-        "to": "assets/js/dashboard/stats",
-        "count": 4
-      },
-      {
-        "from": "assets/js/dashboard/stats/modals",
-        "to": "assets/test-utils",
-        "count": 4
-      },
-      {
         "from": "assets/js/dashboard/stats",
-        "to": "assets/js/dashboard/util",
+        "to": "assets/js/dashboard/annotations",
         "count": 4
       },
       {
         "from": "assets/js/dashboard",
         "to": "assets/js/dashboard/components",
-        "count": 4
-      },
-      {
-        "from": "assets/js/dashboard",
-        "to": "assets/js/dashboard/stats/graph",
         "count": 4
       },
       {
@@ -1147,38 +961,8 @@
         "count": 3
       },
       {
-        "from": "assets/js/dashboard/hooks",
+        "from": "assets/js/dashboard/components",
         "to": "assets/js/dashboard/stats",
-        "count": 3
-      },
-      {
-        "from": "assets/js/dashboard/nav-menu/query-periods",
-        "to": "assets/js/dashboard/components",
-        "count": 3
-      },
-      {
-        "from": "assets/js/dashboard/nav-menu/query-periods",
-        "to": "assets/js/dashboard/navigation",
-        "count": 3
-      },
-      {
-        "from": "assets/js/dashboard/nav-menu/query-periods",
-        "to": "assets/js/dashboard/util",
-        "count": 3
-      },
-      {
-        "from": "assets/js/dashboard/nav-menu",
-        "to": "assets/js/dashboard/nav-menu/segments",
-        "count": 3
-      },
-      {
-        "from": "assets/js/dashboard/nav-menu",
-        "to": "assets/js/dashboard/navigation",
-        "count": 3
-      },
-      {
-        "from": "assets/js/dashboard/nav-menu",
-        "to": "assets/js/dashboard/stats/graph",
         "count": 3
       },
       {
@@ -1187,43 +971,8 @@
         "count": 3
       },
       {
-        "from": "assets/js/dashboard/stats/devices",
-        "to": "assets/js/dashboard/util",
-        "count": 3
-      },
-      {
-        "from": "assets/js/dashboard/stats/graph",
-        "to": "assets/js/dashboard/hooks",
-        "count": 3
-      },
-      {
-        "from": "assets/js/dashboard/stats/locations",
-        "to": "assets/js/dashboard/components",
-        "count": 3
-      },
-      {
-        "from": "assets/js/dashboard/stats/locations",
-        "to": "assets/js/dashboard/stats",
-        "count": 3
-      },
-      {
-        "from": "assets/js/dashboard/stats/modals",
-        "to": "assets/js/dashboard/hooks",
-        "count": 3
-      },
-      {
-        "from": "assets/js/dashboard/stats/sources",
-        "to": "assets/js/dashboard/stats/modals",
-        "count": 3
-      },
-      {
         "from": "assets/js/dashboard",
-        "to": "assets/js/dashboard/stats/modals",
-        "count": 3
-      },
-      {
-        "from": "assets/js/dashboard",
-        "to": "assets/js/dashboard/stats/sources",
+        "to": "assets/js/dashboard/nav-menu",
         "count": 3
       },
       {
@@ -1243,7 +992,7 @@
       },
       {
         "from": "assets/js/dashboard/annotations",
-        "to": "assets/js/dashboard/stats/graph",
+        "to": "assets/js/dashboard/stats",
         "count": 2
       },
       {
@@ -1257,23 +1006,13 @@
         "count": 2
       },
       {
+        "from": "assets/js/dashboard/extra",
+        "to": "assets/js/dashboard/stats",
+        "count": 2
+      },
+      {
         "from": "assets/js/dashboard/filtering",
         "to": "assets/js/dashboard/navigation",
-        "count": 2
-      },
-      {
-        "from": "assets/js/dashboard/hooks",
-        "to": "assets/js/dashboard/stats/graph",
-        "count": 2
-      },
-      {
-        "from": "assets/js/dashboard/nav-menu/query-periods",
-        "to": "assets/js/dashboard/nav-menu",
-        "count": 2
-      },
-      {
-        "from": "assets/js/dashboard/nav-menu/segments",
-        "to": "assets/js/dashboard/nav-menu",
         "count": 2
       },
       {
@@ -1292,83 +1031,8 @@
         "count": 2
       },
       {
-        "from": "assets/js/dashboard/stats/csv-export",
-        "to": "assets/js/dashboard/components",
-        "count": 2
-      },
-      {
-        "from": "assets/js/dashboard/stats/csv-export",
-        "to": "assets/js/dashboard/stats",
-        "count": 2
-      },
-      {
-        "from": "assets/js/dashboard/stats/csv-export",
-        "to": "assets/js/dashboard/stats/graph",
-        "count": 2
-      },
-      {
-        "from": "assets/js/dashboard/stats/devices",
-        "to": "assets/js/dashboard/stats/modals",
-        "count": 2
-      },
-      {
-        "from": "assets/js/dashboard/stats/graph",
-        "to": "assets/js/dashboard/navigation",
-        "count": 2
-      },
-      {
-        "from": "assets/js/dashboard/stats/locations",
-        "to": "assets/js/dashboard/stats/modals",
-        "count": 2
-      },
-      {
-        "from": "assets/js/dashboard/stats/modals",
-        "to": "assets/js/dashboard/navigation",
-        "count": 2
-      },
-      {
-        "from": "assets/js/dashboard/stats/pages",
-        "to": "assets/js/dashboard/components",
-        "count": 2
-      },
-      {
-        "from": "assets/js/dashboard/stats/pages",
-        "to": "assets/js/dashboard/stats/modals",
-        "count": 2
-      },
-      {
-        "from": "assets/js/dashboard/stats/reports",
-        "to": "assets/js/dashboard/components",
-        "count": 2
-      },
-      {
-        "from": "assets/js/dashboard/stats/sources",
-        "to": "assets/js/dashboard/components",
-        "count": 2
-      },
-      {
-        "from": "assets/js/dashboard/stats/sources",
-        "to": "assets/js/dashboard/hooks",
-        "count": 2
-      },
-      {
-        "from": "assets/js/dashboard/stats/sources",
-        "to": "assets/js/dashboard/stats/pages",
-        "count": 2
-      },
-      {
         "from": "assets/js/dashboard/stats",
-        "to": "assets/js/dashboard/components",
-        "count": 2
-      },
-      {
-        "from": "assets/js/dashboard/stats",
-        "to": "assets/js/dashboard/navigation",
-        "count": 2
-      },
-      {
-        "from": "assets/js/dashboard/stats",
-        "to": "assets/js/dashboard/stats/reports",
+        "to": "assets/js/dashboard/extra",
         "count": 2
       },
       {
@@ -1379,31 +1043,6 @@
       {
         "from": "assets/js/dashboard",
         "to": "assets/js/dashboard/filtering",
-        "count": 2
-      },
-      {
-        "from": "assets/js/dashboard",
-        "to": "assets/js/dashboard/nav-menu",
-        "count": 2
-      },
-      {
-        "from": "assets/js/dashboard",
-        "to": "assets/js/dashboard/stats",
-        "count": 2
-      },
-      {
-        "from": "assets/js/dashboard",
-        "to": "assets/js/dashboard/stats/devices",
-        "count": 2
-      },
-      {
-        "from": "assets/js/dashboard",
-        "to": "assets/js/dashboard/stats/locations",
-        "count": 2
-      },
-      {
-        "from": "assets/js/dashboard",
-        "to": "assets/js/dashboard/stats/pages",
         "count": 2
       },
       {
@@ -1423,7 +1062,12 @@
       },
       {
         "from": "assets/test-utils",
-        "to": "assets/js/dashboard/stats/graph",
+        "to": "assets/js/dashboard/stats",
+        "count": 2
+      },
+      {
+        "from": "e2e/tests/mcp",
+        "to": "e2e/tests",
         "count": 2
       },
       {
@@ -1442,48 +1086,18 @@
         "count": 1
       },
       {
-        "from": "assets/js/dashboard/components",
-        "to": "assets/js/dashboard/stats",
-        "count": 1
-      },
-      {
-        "from": "assets/js/dashboard/components",
-        "to": "assets/js/dashboard/stats/behaviours",
-        "count": 1
-      },
-      {
-        "from": "assets/js/dashboard/components",
-        "to": "assets/js/dashboard/stats/modals",
-        "count": 1
-      },
-      {
         "from": "assets/js/dashboard/error",
         "to": "assets/js/dashboard/navigation",
         "count": 1
       },
       {
         "from": "assets/js/dashboard/error",
-        "to": "assets/js/dashboard/stats/modals",
-        "count": 1
-      },
-      {
-        "from": "assets/js/dashboard/extra/funnel",
-        "to": "assets/js/dashboard/components",
-        "count": 1
-      },
-      {
-        "from": "assets/js/dashboard/extra/funnel",
-        "to": "assets/js/dashboard/hooks",
-        "count": 1
-      },
-      {
-        "from": "assets/js/dashboard/extra/funnel",
         "to": "assets/js/dashboard/stats",
         "count": 1
       },
       {
-        "from": "assets/js/dashboard/extra/funnel",
-        "to": "assets/js/dashboard/stats/reports",
+        "from": "assets/js/dashboard/extra",
+        "to": "assets/js/dashboard/hooks",
         "count": 1
       },
       {
@@ -1492,38 +1106,13 @@
         "count": 1
       },
       {
-        "from": "assets/js/dashboard/nav-menu/query-periods",
-        "to": "assets/test-utils",
-        "count": 1
-      },
-      {
-        "from": "assets/js/dashboard/nav-menu/segments",
+        "from": "assets/js/dashboard/nav-menu",
         "to": "assets/js/dashboard/hooks",
         "count": 1
       },
       {
-        "from": "assets/js/dashboard/nav-menu/segments",
+        "from": "assets/js/dashboard/nav-menu",
         "to": "assets/js/dashboard/segments",
-        "count": 1
-      },
-      {
-        "from": "assets/js/dashboard/nav-menu/segments",
-        "to": "assets/js/dashboard/util",
-        "count": 1
-      },
-      {
-        "from": "assets/js/dashboard/nav-menu",
-        "to": "assets/js/dashboard/nav-menu/query-periods",
-        "count": 1
-      },
-      {
-        "from": "assets/js/dashboard/nav-menu",
-        "to": "assets/js/dashboard/stats",
-        "count": 1
-      },
-      {
-        "from": "assets/js/dashboard/nav-menu",
-        "to": "assets/js/dashboard/stats/csv-export",
         "count": 1
       },
       {
@@ -1542,88 +1131,8 @@
         "count": 1
       },
       {
-        "from": "assets/js/dashboard/stats/behaviours",
-        "to": "assets/js/dashboard/extra/exploration",
-        "count": 1
-      },
-      {
-        "from": "assets/js/dashboard/stats/behaviours",
-        "to": "assets/js/dashboard/extra/funnel",
-        "count": 1
-      },
-      {
-        "from": "assets/js/dashboard/stats/behaviours",
-        "to": "assets/js/dashboard/hooks",
-        "count": 1
-      },
-      {
-        "from": "assets/js/dashboard/stats/behaviours",
-        "to": "assets/js/dashboard/stats/modals",
-        "count": 1
-      },
-      {
-        "from": "assets/js/dashboard/stats/behaviours",
-        "to": "assets/js/dashboard/stats/pages",
-        "count": 1
-      },
-      {
-        "from": "assets/js/dashboard/stats/csv-export",
-        "to": "assets/js/dashboard/stats/reports",
-        "count": 1
-      },
-      {
-        "from": "assets/js/dashboard/stats/csv-export",
-        "to": "assets/test-utils",
-        "count": 1
-      },
-      {
-        "from": "assets/js/dashboard/stats/devices",
-        "to": "assets/js/dashboard/components",
-        "count": 1
-      },
-      {
-        "from": "assets/js/dashboard/stats/locations",
+        "from": "assets/js/dashboard/stats",
         "to": "assets/data",
-        "count": 1
-      },
-      {
-        "from": "assets/js/dashboard/stats/locations",
-        "to": "assets/js/dashboard/hooks",
-        "count": 1
-      },
-      {
-        "from": "assets/js/dashboard/stats/locations",
-        "to": "assets/js/dashboard/navigation",
-        "count": 1
-      },
-      {
-        "from": "assets/js/dashboard/stats/modals",
-        "to": "assets/js/dashboard/stats/behaviours",
-        "count": 1
-      },
-      {
-        "from": "assets/js/dashboard/stats/modals",
-        "to": "assets/js/dashboard/stats/pages",
-        "count": 1
-      },
-      {
-        "from": "assets/js/dashboard/stats/modals",
-        "to": "assets/js/dashboard/stats/sources",
-        "count": 1
-      },
-      {
-        "from": "assets/js/dashboard/stats/reports",
-        "to": "assets/js/dashboard/hooks",
-        "count": 1
-      },
-      {
-        "from": "assets/js/dashboard/stats",
-        "to": "assets/js/dashboard/hooks",
-        "count": 1
-      },
-      {
-        "from": "assets/js/dashboard/stats",
-        "to": "assets/js/dashboard/stats/sources",
         "count": 1
       },
       {
@@ -1653,27 +1162,7 @@
       },
       {
         "from": "assets/js/dashboard",
-        "to": "assets/js/dashboard/nav-menu/segments",
-        "count": 1
-      },
-      {
-        "from": "assets/js/dashboard",
         "to": "assets/js/dashboard/segments",
-        "count": 1
-      },
-      {
-        "from": "assets/js/dashboard",
-        "to": "assets/js/dashboard/stats/behaviours",
-        "count": 1
-      },
-      {
-        "from": "assets/js/dashboard",
-        "to": "assets/js/dashboard/stats/csv-export",
-        "count": 1
-      },
-      {
-        "from": "assets/js/dashboard",
-        "to": "assets/js/dashboard/stats/reports",
         "count": 1
       },
       {
@@ -1728,7 +1217,7 @@
       },
       {
         "name": "@playwright/test",
-        "files": 46
+        "files": 47
       },
       {
         "name": "@heroicons/react",
@@ -1804,15 +1293,15 @@
   "coChange": {
     "chart": "arc",
     "available": true,
-    "pairCount": 55807,
-    "bulkCommitsSkipped": 23,
+    "pairCount": 57021,
+    "bulkCommitsSkipped": 24,
     "rolledUp": true,
-    "rollUpNote": "Only the 30 most frequent of 55807 file pairs are shown.",
+    "rollUpNote": "Only the 30 most frequent of 57021 file pairs are shown.",
     "pairs": [
       {
         "a": "lib/plausible_web/controllers/site_controller.ex",
         "b": "test/plausible_web/controllers/site_controller_test.exs",
-        "count": 86
+        "count": 87
       },
       {
         "a": "lib/plausible_web/controllers/api/stats_controller.ex",
@@ -1852,7 +1341,7 @@
       {
         "a": "lib/plausible/billing/billing.ex",
         "b": "test/plausible/billing/billing_test.exs",
-        "count": 55
+        "count": 56
       },
       {
         "a": "lib/plausible_web/controllers/auth_controller.ex",
@@ -1875,13 +1364,18 @@
         "count": 44
       },
       {
-        "a": "lib/plausible/stats/clickhouse.ex",
-        "b": "lib/plausible_web/controllers/api/stats_controller.ex",
+        "a": "lib/plausible_web/controllers/api/stats_controller.ex",
+        "b": "lib/plausible_web/router.ex",
+        "count": 42
+      },
+      {
+        "a": "lib/plausible/application.ex",
+        "b": "mix.exs",
         "count": 41
       },
       {
-        "a": "lib/plausible_web/controllers/api/stats_controller.ex",
-        "b": "lib/plausible_web/router.ex",
+        "a": "lib/plausible/stats/clickhouse.ex",
+        "b": "lib/plausible_web/controllers/api/stats_controller.ex",
         "count": 41
       },
       {
@@ -1893,11 +1387,6 @@
         "a": "lib/plausible_web/controllers/auth_controller.ex",
         "b": "lib/plausible_web/controllers/site_controller.ex",
         "count": 41
-      },
-      {
-        "a": "lib/plausible/application.ex",
-        "b": "mix.exs",
-        "count": 40
       },
       {
         "a": "lib/plausible/sites.ex",
@@ -1912,7 +1401,7 @@
       {
         "a": "config/runtime.exs",
         "b": "lib/plausible/application.ex",
-        "count": 38
+        "count": 39
       },
       {
         "a": "lib/plausible/sites.ex",
@@ -1920,14 +1409,14 @@
         "count": 38
       },
       {
-        "a": "lib/plausible_web/controllers/stats_controller.ex",
-        "b": "lib/plausible_web/router.ex",
+        "a": "lib/plausible/stats/base.ex",
+        "b": "lib/plausible/stats/query.ex",
         "count": 38
       },
       {
-        "a": "lib/plausible/stats/base.ex",
-        "b": "lib/plausible/stats/query.ex",
-        "count": 37
+        "a": "lib/plausible_web/controllers/stats_controller.ex",
+        "b": "lib/plausible_web/router.ex",
+        "count": 38
       },
       {
         "a": "lib/plausible_web/controllers/auth_controller.ex",

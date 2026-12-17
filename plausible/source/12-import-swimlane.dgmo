@@ -23,9 +23,9 @@ lane ImportAnalytics worker green
     -ok-> Mark completed
     -error-> Purge imported rows
   Mark completed -> Send success email
+  Send success email -> Read result email
   Purge imported rows -> Mark failed
   Mark failed -> Send failure email
-  Send success email -> Read result email
   Send failure email -> Read result email
 lane ClickHouse purple
   Write imported rows -> <Import succeeded?>

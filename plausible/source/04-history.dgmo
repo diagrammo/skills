@@ -14,8 +14,6 @@ tag Kind as k
   Changed 331,944 lines across 21 files (commit e6d83e9).
 2024-07-05 Remove Universal Analytics import logic  k: Large commit
   Changed 865,919 lines across 33 files (commit 35596e8).
-2025-04-08 v3.0.0-rc.0  k: Release
-  Release commit de1bde4.
 2025-04-08 v3.0.0-rc.1  k: Release
   Release commit 54c1737.
 2025-04-08 v3.0.0-rc.2  k: Release
@@ -44,3 +42,5 @@ tag Kind as k
   Release commit 5a7c3ca.
 2026-05-15 v3.2.1  k: Release
   Release commit e4f5a87.
+2026-11-23 v3.2.2  k: Release
+  Release commit 8ace1f3.
