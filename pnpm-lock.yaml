@@ -9,8 +9,8 @@ importers:
   .:
     devDependencies:
       '@diagrammo/dgmo-mcp':
-        specifier: 0.29.22
-        version: 0.29.22
+        specifier: 0.29.23
+        version: 0.29.23
       '@types/node':
         specifier: ^26.6.11
         version: 26.6.11
@@ -78,8 +78,8 @@ packages:
     resolution: {integrity: sha512-OoKoR0f76dCY666JlcbhmVTs2drYj1GUXZTYTcbUgJjh9Nv41aFfZ21bPQTERm5+L5cBDo466NltB2lplS5GBw==}
     engines: {node: '>=20.19.0'}
 
-  '@diagrammo/dgmo-mcp@0.29.22':
-    resolution: {integrity: sha512-HNVX0Q7G4d+taT8CZD8LGY9vTFpJZPy2IUndcTt+YXZp3c3iyTP5UvtlSJxeFzME8jXMaSkHn9G8rEooKUvG9w==}
+  '@diagrammo/dgmo-mcp@0.29.23':
+    resolution: {integrity: sha512-JNnME09yyf2/Es6HdCMfCuXFX2dqKToN8BXizgfGcbxsA1eGZUXy9eKDbKFxObUg/u66d7GgZYT6hS0rJEW5cw==}
     engines: {node: '>=20.6'}
     hasBin: true
 
@@ -971,10 +971,6 @@ packages:
     resolution: {integrity: sha512-6x6dK6zJdpTzF4sQeNYxwtvBzf6Eg4GtlesS94HOvTudUeyK2WXAaIfmDgsyslYrRBeFIlsi54AYsFGUuhmvrQ==}
     engines: {node: '>= 0.4'}
 
-  source-map-js@1.2.2:
-    resolution: {integrity: sha512-KGj/8Y43x35aZVDtt+J4mK1hoLGHULMYfSkODJNQjNDC3oW1PqPoxMwo0pLUsWM/UEGzON/NxeHywEfNXNP3Vw==}
-    engines: {node: '>=0.10.0'}
-
   source-map-js@1.3.0:
     resolution: {integrity: sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==}
     engines: {node: '>=6.0.0'}
@@ -1170,8 +1166,8 @@ packages:
     peerDependencies:
       zod: ^3.25.28 || ^4
 
-  zod@3.25.76:
-    resolution: {integrity: sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCfnDlvuBSSFS02bcXu4Lmea0AFIUwbLWxWPx3d9p8S5QoaujKcNQxcQ==}
+  zod@4.6.7:
+    resolution: {integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==}
 
 snapshots:
 
@@ -1223,13 +1219,13 @@ snapshots:
 
   '@csstools/css-tokenizer@4.0.2': {}
 
-  '@diagrammo/dgmo-mcp@0.29.22':
+  '@diagrammo/dgmo-mcp@0.29.23':
     dependencies:
       '@lezer/lr': 1.4.12
-      '@modelcontextprotocol/sdk': 1.32.2(zod@3.25.76)
+      '@modelcontextprotocol/sdk': 1.32.2(zod@4.6.7)
       '@resvg/resvg-js': 2.6.2
       jsdom: 29.1.1
-      zod: 3.25.76
+      zod: 4.6.7
     transitivePeerDependencies:
       - '@cfworker/json-schema'
       - '@noble/hashes'
@@ -1257,7 +1253,7 @@ snapshots:
     dependencies:
       '@lezer/common': 1.5.5
 
-  '@modelcontextprotocol/sdk@1.32.2(zod@3.25.76)':
+  '@modelcontextprotocol/sdk@1.32.2(zod@4.6.7)':
     dependencies:
       '@hono/node-server': 2.1.6(hono@4.13.17)
       ajv: 8.20.0
@@ -1274,8 +1270,8 @@ snapshots:
       json-schema-typed: 8.0.2
       pkce-challenge: 5.0.1
       raw-body: 3.0.2
-      zod: 3.25.76
-      zod-to-json-schema: 3.25.2(zod@3.25.76)
+      zod: 4.6.7
+      zod-to-json-schema: 3.25.2(zod@4.6.7)
     transitivePeerDependencies:
       - supports-color
 
@@ -1542,7 +1538,7 @@ snapshots:
   css-tree@3.2.1:
     dependencies:
       mdn-data: 2.27.1
-      source-map-js: 1.2.2
+      source-map-js: 1.3.0
 
   data-urls@7.0.0:
     dependencies:
@@ -1996,8 +1992,6 @@ snapshots:
       side-channel-map: 1.0.1
       side-channel-weakmap: 1.0.2
 
-  source-map-js@1.2.2: {}
-
   source-map-js@1.3.0: {}
 
   statuses@2.0.2: {}
@@ -2130,8 +2124,8 @@ snapshots:
 
   xmlchars@2.2.0: {}
 
-  zod-to-json-schema@3.25.2(zod@3.25.76):
+  zod-to-json-schema@3.25.2(zod@4.6.7):
     dependencies:
-      zod: 3.25.76
+      zod: 4.6.7
 
-  zod@3.25.76: {}
+  zod@4.6.7: {}
